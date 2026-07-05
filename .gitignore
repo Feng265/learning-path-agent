@@ -1,0 +1,32 @@
+.env
+data/
+__pycache__/
+*.pyc
+
+# Python
+.venv/
+venv/
+backend/.venv/
+backend/venv/
+.pytest_cache/
+
+# Frontend
+node_modules/
+front/node_modules/
+front/dist/
+.npm-cache/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs and local runtime files
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# Local installers
+node-v*.msi

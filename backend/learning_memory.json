@@ -1,0 +1,1634 @@
+{
+  "profile": {
+    "goal": "我想学习python",
+    "foundation": "零基础",
+    "available_time": "一个小事",
+    "created_at": "2026-06-09"
+  },
+  "plan": {
+    "week": 4,
+    "goal": "我想学习python",
+    "available_time": "一个小事",
+    "domains": [
+      "python"
+    ],
+    "days": [
+      {
+        "day": 1,
+        "title": "建立学习地图与环境",
+        "objective": "结合目标“我想学习python”，在可用时间“一个小事”内完成可验证产出。",
+        "foundation_hint": "当前基础：零基础",
+        "topics": [
+          "拆解学习目标",
+          "配置开发环境",
+          "建立学习笔记模板"
+        ],
+        "resources": [
+          {
+            "name": "Python 官方教程",
+            "url": "https://docs.python.org/zh-cn/3/tutorial/"
+          },
+          {
+            "name": "廖雪峰 Python 教程",
+            "url": "https://www.liaoxuefeng.com/wiki/1016959663602400"
+          },
+          {
+            "name": "freeCodeCamp 中文频道",
+            "url": "https://www.freecodecamp.org/chinese/news/"
+          }
+        ],
+        "exercises": [
+          "写一个 README，说明你的目标、已会内容和本周产出标准。",
+          "用自己的话总结今天最重要的 3 个概念，并写一个小例子验证。"
+        ],
+        "completed": true,
+        "adjustment_note": ""
+      },
+      {
+        "day": 2,
+        "title": "核心概念入门",
+        "objective": "结合目标“我想学习python”，在可用时间“一个小事”内完成可验证产出。",
+        "foundation_hint": "当前基础：零基础",
+        "topics": [
+          "关键术语",
+          "最小可运行示例",
+          "常见错误"
+        ],
+        "resources": [
+          {
+            "name": "廖雪峰 Python 教程",
+            "url": "https://www.liaoxuefeng.com/wiki/1016959663602400"
+          },
+          {
+            "name": "freeCodeCamp 中文频道",
+            "url": "https://www.freecodecamp.org/chinese/news/"
+          },
+          {
+            "name": "B站搜索关键词：目标技能 + 入门 + 实战",
+            "url": "https://search.bilibili.com/all?keyword=编程%20入门%20实战"
+          }
+        ],
+        "exercises": [
+          "复现一个官方最小示例，并修改 3 个参数观察输出变化。",
+          "用自己的话总结今天最重要的 3 个概念，并写一个小例子验证。"
+        ],
+        "completed": false,
+        "adjustment_note": ""
+      },
+      {
+        "day": 3,
+        "title": "基础 API 与常用流程",
+        "objective": "结合目标“我想学习python”，在可用时间“一个小事”内完成可验证产出。",
+        "foundation_hint": "当前基础：零基础",
+        "topics": [
+          "常用 API",
+          "输入输出流程",
+          "调试方法"
+        ],
+        "resources": [
+          {
+            "name": "freeCodeCamp 中文频道",
+            "url": "https://www.freecodecamp.org/chinese/news/"
+          },
+          {
+            "name": "B站搜索关键词：目标技能 + 入门 + 实战",
+            "url": "https://search.bilibili.com/all?keyword=编程%20入门%20实战"
+          },
+          {
+            "name": "Python 官方教程",
+            "url": "https://docs.python.org/zh-cn/3/tutorial/"
+          }
+        ],
+        "exercises": [
+          "用今天学到的 API 完成一个 30 行以内的小脚本。",
+          "用自己的话总结今天最重要的 3 个概念，并写一个小例子验证。"
+        ],
+        "completed": false,
+        "adjustment_note": ""
+      },
+      {
+        "day": 4,
+        "title": "小项目 1：端到端练习",
+        "objective": "结合目标“我想学习python”，在可用时间“一个小事”内完成可验证产出。",
+        "foundation_hint": "当前基础：零基础",
+        "topics": [
+          "需求拆解",
+          "实现主流程",
+          "保存结果"
+        ],
+        "resources": [
+          {
+            "name": "B站搜索关键词：目标技能 + 入门 + 实战",
+            "url": "https://search.bilibili.com/all?keyword=编程%20入门%20实战"
+          },
+          {
+            "name": "Python 官方教程",
+            "url": "https://docs.python.org/zh-cn/3/tutorial/"
+          },
+          {
+            "name": "廖雪峰 Python 教程",
+            "url": "https://www.liaoxuefeng.com/wiki/1016959663602400"
+          }
+        ],
+        "exercises": [
+          "完成一个能从输入到输出闭环运行的小项目，并记录卡点。",
+          "用自己的话总结今天最重要的 3 个概念，并写一个小例子验证。"
+        ],
+        "completed": false,
+        "adjustment_note": ""
+      },
+      {
+        "day": 5,
+        "title": "质量提升与边界情况",
+        "objective": "结合目标“我想学习python”，在可用时间“一个小事”内完成可验证产出。",
+        "foundation_hint": "当前基础：零基础",
+        "topics": [
+          "异常处理",
+          "代码结构",
+          "结果校验"
+        ],
+        "resources": [
+          {
+            "name": "Python 官方教程",
+            "url": "https://docs.python.org/zh-cn/3/tutorial/"
+          },
+          {
+            "name": "廖雪峰 Python 教程",
+            "url": "https://www.liaoxuefeng.com/wiki/1016959663602400"
+          },
+          {
+            "name": "freeCodeCamp 中文频道",
+            "url": "https://www.freecodecamp.org/chinese/news/"
+          }
+        ],
+        "exercises": [
+          "为昨天的小项目增加 3 个异常输入场景，并处理错误提示。",
+          "用自己的话总结今天最重要的 3 个概念，并写一个小例子验证。"
+        ],
+        "completed": false,
+        "adjustment_note": ""
+      },
+      {
+        "day": 6,
+        "title": "综合实战与复盘",
+        "objective": "结合目标“我想学习python”，在可用时间“一个小事”内完成可验证产出。",
+        "foundation_hint": "当前基础：零基础",
+        "topics": [
+          "综合练习",
+          "知识回忆",
+          "错题整理"
+        ],
+        "resources": [
+          {
+            "name": "廖雪峰 Python 教程",
+            "url": "https://www.liaoxuefeng.com/wiki/1016959663602400"
+          },
+          {
+            "name": "freeCodeCamp 中文频道",
+            "url": "https://www.freecodecamp.org/chinese/news/"
+          },
+          {
+            "name": "B站搜索关键词：目标技能 + 入门 + 实战",
+            "url": "https://search.bilibili.com/all?keyword=编程%20入门%20实战"
+          }
+        ],
+        "exercises": [
+          "不看教程重做一个相似项目，写下仍需查阅的知识点。",
+          "用自己的话总结今天最重要的 3 个概念，并写一个小例子验证。"
+        ],
+        "completed": false,
+        "adjustment_note": ""
+      },
+      {
+        "day": 7,
+        "title": "作品化与下周计划",
+        "objective": "结合目标“我想学习python”，在可用时间“一个小事”内完成可验证产出。",
+        "foundation_hint": "当前基础：零基础",
+        "topics": [
+          "整理项目",
+          "补齐文档",
+          "制定下一步"
+        ],
+        "resources": [
+          {
+            "name": "freeCodeCamp 中文频道",
+            "url": "https://www.freecodecamp.org/chinese/news/"
+          },
+          {
+            "name": "B站搜索关键词：目标技能 + 入门 + 实战",
+            "url": "https://search.bilibili.com/all?keyword=编程%20入门%20实战"
+          },
+          {
+            "name": "Python 官方教程",
+            "url": "https://docs.python.org/zh-cn/3/tutorial/"
+          }
+        ],
+        "exercises": [
+          "把本周成果整理成可展示版本，并列出下周 3 个重点。",
+          "用自己的话总结今天最重要的 3 个概念，并写一个小例子验证。"
+        ],
+        "completed": false,
+        "adjustment_note": ""
+      }
+    ]
+  },
+  "week_number": 4,
+  "current_day_index": 1,
+  "completed_topics": [
+    "Python 语法巩固",
+    "代码结构",
+    "保存结果",
+    "关键术语",
+    "函数与模块",
+    "制定下一步",
+    "实现主流程",
+    "常用 API",
+    "常见错误",
+    "建立学习笔记模板",
+    "异常处理",
+    "拆解学习目标",
+    "拓展阅读或挑战题",
+    "整理项目",
+    "最小可运行示例",
+    "知识回忆",
+    "结果校验",
+    "综合练习",
+    "补齐文档",
+    "调试方法",
+    "输入输出流程",
+    "配置开发环境",
+    "错题整理",
+    "需求拆解"
+  ],
+  "feedback_history": [
+    {
+      "date": "2026-06-09",
+      "week": 1,
+      "day": 1,
+      "title": "建立学习地图与环境",
+      "topics": [
+        "Python 语法巩固",
+        "函数与模块",
+        "拆解学习目标",
+        "配置开发环境"
+      ],
+      "feedback": "容易"
+    },
+    {
+      "date": "2026-06-09",
+      "week": 1,
+      "day": 2,
+      "title": "核心概念入门",
+      "topics": [
+        "Python 语法巩固",
+        "函数与模块",
+        "关键术语",
+        "最小可运行示例",
+        "拓展阅读或挑战题"
+      ],
+      "feedback": "适中"
+    },
+    {
+      "date": "2026-06-09",
+      "week": 1,
+      "day": 3,
+      "title": "基础 API 与常用流程",
+      "topics": [
+        "Python 语法巩固",
+        "函数与模块",
+        "常用 API",
+        "输入输出流程"
+      ],
+      "feedback": "困难"
+    },
+    {
+      "date": "2026-06-09",
+      "week": 1,
+      "day": 4,
+      "title": "小项目 1：端到端练习",
+      "topics": [
+        "Python 语法巩固",
+        "函数与模块",
+        "需求拆解",
+        "实现主流程"
+      ],
+      "feedback": "适中"
+    },
+    {
+      "date": "2026-06-09",
+      "week": 1,
+      "day": 5,
+      "title": "质量提升与边界情况",
+      "topics": [
+        "Python 语法巩固",
+        "函数与模块",
+        "异常处理",
+        "代码结构"
+      ],
+      "feedback": "容易"
+    },
+    {
+      "date": "2026-06-09",
+      "week": 1,
+      "day": 6,
+      "title": "综合实战与复盘",
+      "topics": [
+        "Python 语法巩固",
+        "函数与模块",
+        "综合练习",
+        "知识回忆",
+        "拓展阅读或挑战题"
+      ],
+      "feedback": "适中"
+    },
+    {
+      "date": "2026-06-09",
+      "week": 1,
+      "day": 7,
+      "title": "作品化与下周计划",
+      "topics": [
+        "Python 语法巩固",
+        "函数与模块",
+        "整理项目",
+        "补齐文档"
+      ],
+      "feedback": "适中"
+    },
+    {
+      "date": "2026-06-09",
+      "week": 2,
+      "day": 1,
+      "title": "建立学习地图与环境",
+      "topics": [
+        "拆解学习目标",
+        "配置开发环境",
+        "建立学习笔记模板"
+      ],
+      "feedback": "适中"
+    },
+    {
+      "date": "2026-06-09",
+      "week": 2,
+      "day": 2,
+      "title": "核心概念入门",
+      "topics": [
+        "关键术语",
+        "最小可运行示例",
+        "常见错误"
+      ],
+      "feedback": "容易"
+    },
+    {
+      "date": "2026-06-09",
+      "week": 2,
+      "day": 3,
+      "title": "基础 API 与常用流程",
+      "topics": [
+        "常用 API",
+        "输入输出流程",
+        "调试方法",
+        "拓展阅读或挑战题"
+      ],
+      "feedback": "适中"
+    },
+    {
+      "date": "2026-06-09",
+      "week": 2,
+      "day": 4,
+      "title": "小项目 1：端到端练习",
+      "topics": [
+        "需求拆解",
+        "实现主流程",
+        "保存结果"
+      ],
+      "feedback": "困难"
+    },
+    {
+      "date": "2026-06-09",
+      "week": 2,
+      "day": 5,
+      "title": "质量提升与边界情况",
+      "topics": [
+        "异常处理",
+        "代码结构",
+        "结果校验"
+      ],
+      "feedback": "容易"
+    },
+    {
+      "date": "2026-06-09",
+      "week": 2,
+      "day": 6,
+      "title": "综合实战与复盘",
+      "topics": [
+        "综合练习",
+        "知识回忆",
+        "错题整理",
+        "拓展阅读或挑战题"
+      ],
+      "feedback": "适中"
+    },
+    {
+      "date": "2026-06-09",
+      "week": 2,
+      "day": 7,
+      "title": "作品化与下周计划",
+      "topics": [
+        "整理项目",
+        "补齐文档",
+        "制定下一步"
+      ],
+      "feedback": "适中"
+    },
+    {
+      "date": "2026-06-09",
+      "week": 4,
+      "day": 1,
+      "title": "建立学习地图与环境",
+      "topics": [
+        "拆解学习目标",
+        "配置开发环境",
+        "建立学习笔记模板"
+      ],
+      "feedback": "困难"
+    }
+  ],
+  "review_schedule": [
+    {
+      "topic": "Python 语法巩固",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "Python 语法巩固",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "Python 语法巩固",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "函数与模块",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "函数与模块",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "函数与模块",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "拆解学习目标",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "拆解学习目标",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "拆解学习目标",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "配置开发环境",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "配置开发环境",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "配置开发环境",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "Python 语法巩固",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "Python 语法巩固",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "Python 语法巩固",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "函数与模块",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "函数与模块",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "函数与模块",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "关键术语",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "关键术语",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "关键术语",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "最小可运行示例",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "最小可运行示例",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "最小可运行示例",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "拓展阅读或挑战题",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "拓展阅读或挑战题",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "拓展阅读或挑战题",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "Python 语法巩固",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "Python 语法巩固",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "Python 语法巩固",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "函数与模块",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "函数与模块",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "函数与模块",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "常用 API",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "常用 API",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "常用 API",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "输入输出流程",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "输入输出流程",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "输入输出流程",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "Python 语法巩固",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "Python 语法巩固",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "Python 语法巩固",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "函数与模块",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "函数与模块",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "函数与模块",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "需求拆解",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "需求拆解",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "需求拆解",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "实现主流程",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "实现主流程",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "实现主流程",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "Python 语法巩固",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "Python 语法巩固",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "Python 语法巩固",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "函数与模块",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "函数与模块",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "函数与模块",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "异常处理",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "异常处理",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "异常处理",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "代码结构",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "代码结构",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "代码结构",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "Python 语法巩固",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "Python 语法巩固",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "Python 语法巩固",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "函数与模块",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "函数与模块",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "函数与模块",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "综合练习",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "综合练习",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "综合练习",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "知识回忆",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "知识回忆",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "知识回忆",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "拓展阅读或挑战题",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "拓展阅读或挑战题",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "拓展阅读或挑战题",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "Python 语法巩固",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "Python 语法巩固",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "Python 语法巩固",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "函数与模块",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "函数与模块",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "函数与模块",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "整理项目",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "整理项目",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "整理项目",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "补齐文档",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "补齐文档",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "补齐文档",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "拆解学习目标",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "拆解学习目标",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "拆解学习目标",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "配置开发环境",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "配置开发环境",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "配置开发环境",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "建立学习笔记模板",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "建立学习笔记模板",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "建立学习笔记模板",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "关键术语",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "关键术语",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "关键术语",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "最小可运行示例",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "最小可运行示例",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "最小可运行示例",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "常见错误",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "常见错误",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "常见错误",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "常用 API",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "常用 API",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "常用 API",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "输入输出流程",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "输入输出流程",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "输入输出流程",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "调试方法",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "调试方法",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "调试方法",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "拓展阅读或挑战题",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "拓展阅读或挑战题",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "拓展阅读或挑战题",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "需求拆解",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "需求拆解",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "需求拆解",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "实现主流程",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "实现主流程",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "实现主流程",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "保存结果",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "保存结果",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "保存结果",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "异常处理",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "异常处理",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "异常处理",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "代码结构",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "代码结构",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "代码结构",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "结果校验",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "结果校验",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "结果校验",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "综合练习",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "综合练习",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "综合练习",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "知识回忆",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "知识回忆",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "知识回忆",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "错题整理",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "错题整理",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "错题整理",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "拓展阅读或挑战题",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "拓展阅读或挑战题",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "拓展阅读或挑战题",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "整理项目",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "整理项目",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "整理项目",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "补齐文档",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "补齐文档",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "补齐文档",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "制定下一步",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "制定下一步",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "制定下一步",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "拆解学习目标",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "拆解学习目标",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "拆解学习目标",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "配置开发环境",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "配置开发环境",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "配置开发环境",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    },
+    {
+      "topic": "建立学习笔记模板",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-10",
+      "interval_days": 1,
+      "completed": false
+    },
+    {
+      "topic": "建立学习笔记模板",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-12",
+      "interval_days": 3,
+      "completed": false
+    },
+    {
+      "topic": "建立学习笔记模板",
+      "learned_on": "2026-06-09",
+      "review_on": "2026-06-16",
+      "interval_days": 7,
+      "completed": false
+    }
+  ]
+}
